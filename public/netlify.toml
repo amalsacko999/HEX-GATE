@@ -1,0 +1,7 @@
+[build]
+publish = "."
+[[redirects]]
+from = "/pair"
+to = "https://TON-BOT.onrender.com/pair"
+status = 200
+force = true
