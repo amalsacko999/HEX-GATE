@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hex-gate
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    disk: { name: hex-data, mountPath: /data, sizeGB: 1 }
+    envVars:
+      - { key: DATA_DIR, value: /data }
+      - { key: MAX_SESSIONS, value: "10" }
+      - { key: GIPHY_KEY, sync: false }
