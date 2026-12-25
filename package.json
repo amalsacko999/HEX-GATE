@@ -1,0 +1,2 @@
+{"name":"hex-gate","version":"1.0.0","main":"index.js","engines":{"node":">=20"},"scripts":{"start":"node index.js"},
+"dependencies":{"baileys":"6.7.23","pino":"^9.5.0","dotenv":"^16.4.5","ffmpeg-static":"^5.2.0","node-webpmux":"^3.2.0","yt-dlp-exec":"^1.0.2"}}
